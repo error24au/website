@@ -3,3 +3,4 @@
 /.astro
 .env
 .DS_Store
+/.wrangler
