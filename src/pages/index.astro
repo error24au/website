@@ -1,168 +1,143 @@
+---
+import "../styles/global.css";
+
+const title = "Error 24: software made in Warrnambool";
+const description =
+    "Error 24 is two people making simple, practical software in Warrnambool, Victoria. We make Stagely, an app for community and youth theatre.";
+const email = "hello@error24.com.au";
+---
+
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
     <head>
         <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Error 24 — Software Studio</title>
-        <meta
-            name="description"
-            content="Error 24 is an independent software studio building tools for creative communities."
-        />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>{title}</title>
+        <meta name="description" content={description} />
+        <meta name="theme-color" content="#0b4f4c" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={title} />
+        <meta property="og:description" content={description} />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
-            href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Overpass:wght@400;600;700;800&display=swap"
             rel="stylesheet"
         />
-        <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
     </head>
-    <body
-        class="min-h-screen bg-[#0d1117] text-[#e2e7eb] antialiased text-[17px]"
-    >
-        <nav class="border-b border-white/10 py-5">
-            <div class="mx-auto flex w-full max-w-[720px] items-center justify-between px-6">
-                <div class="flex items-center gap-[0.65rem]">
-                    <span
-                        class="[font-family:'JetBrains_Mono','SF_Mono',monospace] text-[0.85rem] font-semibold tracking-tight text-[#e2e7eb]"
-                        >error</span
-                    >
-                    <div
-                        class="flex h-8 w-8 items-center justify-center rounded-md border-2 border-[#25a9b2] [font-family:'JetBrains_Mono','SF_Mono',monospace] text-[0.8rem] font-bold text-[#40c5cc]"
-                    >
+    <body>
+        <div class="bg-sea text-white">
+            <header class="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-6 sm:px-8">
+                <a
+                    href="/"
+                    aria-label="Error 24"
+                    class="flex items-center gap-2 text-2xl font-extrabold tracking-tight"
+                >
+                    <span class="pt-1 leading-none">Error</span>
+                    <span class="rounded-md bg-white px-2 pb-1 pt-1.5 leading-none text-sea">
                         24
-                    </div>
-                </div>
-            </div>
-        </nav>
+                    </span>
+                </a>
+                <a
+                    href="#contact"
+                    class="font-semibold underline-offset-4 hover:underline"
+                >
+                    Get in touch
+                </a>
+            </header>
+        </div>
 
         <main class="flex-1">
-            <section class="py-16 sm:py-24 sm:pb-16">
-                <div class="mx-auto w-full max-w-[720px] px-6">
-                    <h1
-                        class="animate-fade-in-up opacity-0 [animation-delay:0.05s] text-[clamp(2rem,4vw,2.75rem)] font-semibold leading-[1.2] tracking-[-0.03em] text-[#f8fafb]"
-                    >
-                        Tools to help creative people<br /><span class="text-[#40c5cc]"
-                            >get stuff done.</span>
+            <section class="-mt-px bg-sea text-white">
+                <div class="mx-auto w-full max-w-6xl px-5 pb-16 pt-20 sm:px-8 sm:pb-24 sm:pt-36">
+                    <h1 class="max-w-5xl text-[clamp(2.75rem,8.5vw,7rem)] leading-[0.98]">
+                        Simple software made in Warrnambool
                     </h1>
-                </div>
-            </section>
-
-            <section class="py-12 sm:py-16">
-                <div class="mx-auto w-full max-w-[720px] px-6">
-                    <div
-                        class="mb-10 animate-fade-in-up opacity-0 [animation-delay:0.2s] [font-family:'JetBrains_Mono','SF_Mono',monospace] text-[0.8rem] font-medium uppercase tracking-[0.15em] text-[#25a9b2]"
-                    >
-                        // about
-                    </div>
-                    <p
-                        class="mb-4 animate-fade-in-up opacity-0 [animation-delay:0.3s] text-[0.95rem] font-light leading-[1.75] text-[#94a3b0]"
-                    >
-                        Error 24 is a two-person software studio. We focus on
-                        building tools that solve real operational problems for
-                        communities that are typically underserved by software.
-                    </p>
-                    <p
-                        class="mb-4 animate-fade-in-up opacity-0 [animation-delay:0.3s] text-[0.95rem] font-light leading-[1.75] text-[#94a3b0]"
-                    >
-                        At the moment, we're building <span class="text-white font-medium">Stagely</span>, a production management for performing arts companies.
-                        Scheduling, attendance, communication, and file
-                        sharing - built for the way theatre actually works.
-                    </p>
-                    <p
-                        class="animate-fade-in-up opacity-0 [animation-delay:0.4s] text-[0.95rem] font-light leading-[1.75] text-[#94a3b0]"
-                    >
-                        Based in Warrnambool, Australia.
+                    <p class="mt-8 max-w-xl text-xl leading-relaxed text-foam sm:text-2xl sm:leading-relaxed">
+                        Error 24 builds simple, practical tools for local groups
+                        and businesses.
                     </p>
                 </div>
             </section>
 
-            <section class="py-12 sm:py-16">
-                <div class="mx-auto w-full max-w-[720px] px-6">
-                    <div
-                        class="mb-10 animate-fade-in-up opacity-0 [animation-delay:0.2s] [font-family:'JetBrains_Mono','SF_Mono',monospace] text-[0.8rem] font-medium uppercase tracking-[0.15em] text-[#25a9b2]"
-                    >
-                        // contact
-                    </div>
-                    <form
-                        id="contact-form"
-                        class="flex flex-col gap-4 animate-fade-in-up opacity-0 [animation-delay:0.3s]"
-                        method="POST"
-                        action="/api/contact"
-                    >
-                        <input
-                            class="rounded-md border border-white/10 bg-white/[0.015] px-4 py-3 text-[0.95rem] text-[#e2e7eb] placeholder:text-[#6b7b8a] outline-none transition-colors focus:border-[#25a9b2]/60"
-                            name="name"
-                            required
-                            placeholder="Name"
-                        />
-                        <input
-                            class="rounded-md border border-white/10 bg-white/[0.015] px-4 py-3 text-[0.95rem] text-[#e2e7eb] placeholder:text-[#6b7b8a] outline-none transition-colors focus:border-[#25a9b2]/60"
-                            name="email"
-                            type="email"
-                            required
-                            placeholder="Email"
-                        />
-                        <textarea
-                            class="min-h-[140px] rounded-md border border-white/10 bg-white/[0.015] px-4 py-3 text-[0.95rem] text-[#e2e7eb] placeholder:text-[#6b7b8a] outline-none transition-colors focus:border-[#25a9b2]/60"
-                            name="message"
-                            required
-                            placeholder="Message"
-                        ></textarea>
-                        <div id="cf-turnstile" class="cf-turnstile" data-sitekey="0x4AAAAAACnjR-eMgdcDSOzE" data-theme="dark"></div>
-                        <input type="hidden" name="cf-turnstile-response" id="cf-turnstile-response" />
-                        <button
-                            id="contact-submit"
-                            class="inline-flex w-fit items-center justify-center rounded-md border border-[#25a9b2]/50 bg-[#25a9b2]/[0.12] px-5 py-2.5 [font-family:'JetBrains_Mono','SF_Mono',monospace] text-[0.75rem] uppercase tracking-[0.1em] text-[#40c5cc] transition-colors hover:bg-[#25a9b2]/20"
-                            type="submit"
+            <section class="mx-auto grid w-full max-w-6xl gap-6 px-5 py-16 sm:px-8 sm:py-28 md:grid-cols-[3fr_2fr] md:gap-16">
+                <h2 class="text-3xl leading-tight text-sea sm:text-[2.75rem] sm:leading-[1.12]">
+                    Too many small businesses get sold a platform when all they
+                    need is a tool.
+                </h2>
+                <p class="text-lg leading-relaxed md:pt-2">
+                    Building the tool is our specialty. We keep it small, we
+                    build it carefully, and we listen to the people who’ll be
+                    using it.
+                </p>
+            </section>
+
+            <section
+                class="mx-auto w-full max-w-6xl px-5 sm:px-8"
+                aria-labelledby="work-title"
+            >
+                <h2 id="work-title" class="text-2xl text-sea">
+                    What we’re making
+                </h2>
+                <div class="mt-5 flex flex-col gap-7 rounded-lg bg-stagely-plum p-6 text-white sm:p-10 md:flex-row md:items-center md:gap-12 md:p-14">
+                    <img
+                        src="/stagely-icon.png"
+                        alt=""
+                        width="176"
+                        height="176"
+                        class="h-24 w-24 shrink-0 rounded-3xl border border-white/20 md:h-44 md:w-44 md:rounded-[2.5rem]"
+                    />
+                    <div class="max-w-xl">
+                        <h3 class="font-stagely text-5xl font-bold leading-none tracking-tight text-stagely-butter sm:text-6xl">
+                            Stagely
+                        </h3>
+                        <p class="mt-5 text-lg leading-relaxed text-white/90">
+                            An app for community and youth theatre. Rehearsals,
+                            calls, attendance and announcements live in one
+                            place so everyone knows when they’re needed and the
+                            volunteers running the show stay sane.
+                        </p>
+                        <a
+                            href="https://stagely.com.au"
+                            class="mt-7 inline-flex min-h-11 items-center rounded-full bg-stagely-gold px-6 pb-2.5 pt-3 font-bold leading-snug text-stagely-ink transition-colors hover:bg-stagely-butter"
                         >
-                            Send
-                        </button>
-                        <p
-                            id="contact-feedback"
-                            class="min-h-6 text-sm"
-                            aria-live="polite"
-                        ></p>
-                    </form>
+                            Visit Stagely
+                        </a>
+                    </div>
                 </div>
+            </section>
+
+            <section
+                id="contact"
+                class="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-28"
+                aria-labelledby="contact-title"
+            >
+                <h2
+                    id="contact-title"
+                    class="text-3xl leading-tight text-sea sm:text-[2.75rem] sm:leading-[1.12]"
+                >
+                    Can’t find software that fits?
+                </h2>
+                <p class="mt-4 max-w-xl text-lg leading-relaxed">
+                    If you run a small team and you’re stuck with a clunky way
+                    of doing things, tell us about it. We’ll let you know if we
+                    can help.
+                </p>
+                <a
+                    href={`mailto:${email}`}
+                    class="mt-7 inline-block text-xl font-bold text-sea underline decoration-2 underline-offset-8 hover:decoration-4 sm:text-3xl"
+                >
+                    {email}
+                </a>
             </section>
         </main>
 
-        <footer class="mt-auto border-t border-white/10 py-10">
-            <div class="mx-auto flex w-full max-w-[720px] flex-col gap-3 px-6">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                    <span
-                        class="[font-family:'JetBrains_Mono','SF_Mono',monospace] text-[0.95rem] text-[#556270]"
-                        >&copy; 2025 Error 24 Pty Ltd</span
-                    >
-                </div>
-                <span
-                    class="[font-family:'JetBrains_Mono','SF_Mono',monospace] text-[0.9rem] text-[#44505c]"
-                    >ABN 14 694 990 424</span
-                >
+        <footer class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+            <div class="flex flex-col gap-2 border-t border-ink/20 py-7 text-sm text-ink/70 sm:flex-row sm:justify-between">
+                <span>&copy; {new Date().getFullYear()} Error 24 Pty Ltd</span>
+                <span>ABN 14 694 990 424</span>
             </div>
         </footer>
-        <script>
-          const form = document.getElementById("contact-form") as HTMLFormElement;
-          const msg = document.getElementById("contact-feedback");
-          const turnstileResponse = document.getElementById("cf-turnstile-response") as HTMLInputElement;
-
-          window.onTurnstileSuccess = (token: string) => {
-            turnstileResponse.value = token;
-          };
-
-          form.addEventListener("submit", async (e) => {
-            e.preventDefault();
-
-            const res = await fetch(form.action, {
-              method: "POST",
-              body: new FormData(form),
-            });
-
-            const json = await res.json();
-            msg.textContent = res.ok ? "Thanks, we'll get back to you soon!" : (json.error || "Sorry, failed to send. Try emailing us at: hello [at] error24.com.au");
-            if (res.ok) form.reset();
-          });
-        </script>
-
     </body>
 </html>

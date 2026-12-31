@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import tailwind from '@astrojs/tailwind';
 
 export default defineConfig({
-  integrations: [tailwind()],
+  // global.css already loads Tailwind's base styles.
+  integrations: [tailwind({ applyBaseStyles: false })],
   output: 'static',
 });
