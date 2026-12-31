@@ -5,6 +5,8 @@ const title = "Error 24: software made in Warrnambool";
 const description =
     "Error 24 is two people making simple, practical software in Warrnambool, Victoria. We make Stagely, an app for community and youth theatre.";
 const email = "hello@error24.com.au";
+// Empty on error24.com.au. GitHub Pages serves the site from /website instead.
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 ---
 
 <!doctype html>
@@ -18,7 +20,7 @@ const email = "hello@error24.com.au";
         <meta property="og:type" content="website" />
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
@@ -30,7 +32,7 @@ const email = "hello@error24.com.au";
         <div class="bg-sea text-white">
             <header class="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-6 sm:px-8">
                 <a
-                    href="/"
+                    href={`${base}/`}
                     aria-label="Error 24"
                     class="flex items-center gap-2 text-2xl font-extrabold tracking-tight"
                 >
@@ -82,7 +84,7 @@ const email = "hello@error24.com.au";
                 </h2>
                 <div class="mt-5 flex flex-col gap-7 rounded-lg bg-stagely-plum p-6 text-white sm:p-10 md:flex-row md:items-center md:gap-12 md:p-14">
                     <img
-                        src="/stagely-icon.png"
+                        src={`${base}/stagely-icon.png`}
                         alt=""
                         width="176"
                         height="176"
